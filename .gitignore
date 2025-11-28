@@ -1,0 +1,29 @@
+# Spring Boot
+spring-boot-product-app/target/
+spring-boot-product-app/.mvn/
+spring-boot-product-app/mvnw
+spring-boot-product-app/mvnw.cmd
+spring-boot-product-app/.idea/
+spring-boot-product-app/*.iml
+spring-boot-product-app/*.log
+
+# Flutter/Dart
+smart_buy/.dart_tool/
+smart_buy/.flutter-plugins
+smart_buy/.flutter-plugins-dependencies
+smart_buy/.packages
+smart_buy/build/
+smart_buy/.pub-cache/
+smart_buy/.pub/
+smart_buy/pubspec.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
